@@ -1,0 +1,345 @@
+:root {
+  --orange: #ff6b35;
+  --black: #0a0a0a;
+  --white: #ffffff;
+}
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: "DM Sans", sans-serif;
+  overflow-x: hidden;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 2rem;
+  border-bottom: 1px solid grey;
+  background: rgba(10, 10, 10, 0.85);
+  backdrop-filter: blur(12px);
+}
+
+.nav-logo {
+  font-family: "Syne", sans-serif;
+  font-weight: 800;
+  font-size: 1.1rem;
+  letter-spacing: -0.03em;
+}
+.nav-logo .fullstop {
+  color: var(--orange);
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style-type: none;
+}
+
+.nav-links a {
+  color: grey;
+  text-decoration: none;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: var(--white);
+}
+
+.hero_section {
+  color: var(--white);
+  font-family: "DM Sans", sans-serif;
+  box-sizing: border-box;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 8rem 4rem 4rem;
+  gap: 4rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.hero_section h1 {
+  font-family: "Syne", sans-serif;
+  font-size: 6rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.2rem;
+}
+.hero-text {
+  color: var(--white);
+  font-family: "DM Sans", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.hero-sub {
+  color: gray;
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 420px;
+  margin-bottom: 2.5rem;
+}
+
+.line2 {
+  color: var(--orange);
+}
+
+.hero-btns {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-projects {
+  background: var(--orange);
+  color: var(--black);
+  border: none;
+  padding: 0.85rem 2rem;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border-radius: 3px;
+  letter-spacing: 0.02em;
+}
+
+/* .btn-projects:hover {
+
+} */
+
+.btn-cv {
+  background: transparent;
+  color: var(--white);
+  border: 0.07px solid gray;
+  padding: 0.85rem 2rem;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border-radius: 3px;
+  letter-spacing: 0.02em;
+}
+
+/* .btn-cv:hover{
+
+} */
+
+.accent-bar {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 60%;
+  height: 3px;
+  background: var(--accent);
+}
+
+.hero-image {
+  color: var(--white);
+  font-family: "DM Sans", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+.image-frame {
+  color: var(--white);
+  font-family: "DM Sans", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  width: 350px;
+  height: 500px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.image-div img {
+  width: 95%;
+}
+
+section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 5rem 2rem;
+  border-top: 1px solid grey;
+}
+.section-label {
+  font-size: 0.9rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.section-title {
+  font-family: "Syne", sans-serif;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 3rem;
+}
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+.about-sub {
+  color: gray;
+  font-size: 0.86rem;
+  line-height: 1.7;
+  max-width: 580px;
+  letter-spacing: 0.09rem;
+  margin-bottom: 2.5rem;
+}
+
+.about-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8rem;
+}
+
+.about-images .pic1 {
+  aspect-ratio: unset;
+  margin-top: 40px;
+  grid-row: span 2;
+  width: 110%;
+}
+.about-images .pic2 {
+  aspect-ratio: 1;
+  display: flex;
+  /* height: 20px; */
+  width: 85%;
+
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+.skillbox {
+  background: transparent;
+  border: 1px solid var(--orange);
+  padding: 1.2rem;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.skillbox:hover{
+    background-color: #141414;
+}
+
+.skillbox .skill-icon {
+  font-size: 1.5rem;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+}
+.skillbox .skill-name {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.exp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.exp-item {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid grey;
+}
+.exp-year {
+  color: grey;
+  font-family: "Syne", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding-top: 0.2rem;
+}
+.exp-role {
+  font-family: "Syne", sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+.exp-company {
+  color: grey;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+.exp-desc {
+  color: grey;
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+
+.contact-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+.contact-cta {
+  font-family: "Syne", sans-serif;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+.contact-cta span {
+  color: gray;
+}
+.contact-email {
+  color: grey;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+.social-links {
+  display: flex;
+  gap: 1rem;
+}
+.social-btn {
+  border: 1px solid var(--white);
+  background: transparent;
+  color: var(--white);
+  padding: 0.6rem 1.2rem;
+  border-radius: 3px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  font-family: "DM Sans", sans-serif;
+  letter-spacing: 0.05em;
+}
+
+footer {
+  border-top: 1px solid var(--white);
+  padding: 1.5rem 2rem;
+  text-align: center;
+  font-size: 0.8rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
